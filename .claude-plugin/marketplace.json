@@ -1,0 +1,16 @@
+{
+  "name": "aklilu-studio",
+  "description": "Aklilu Studio: YouTube AI agents for the aklilu.co channel",
+  "owner": {
+    "name": "Hassam Islam"
+  },
+  "plugins": [
+    {
+      "name": "youtube-studio",
+      "source": "./plugins/youtube-studio",
+      "description": "21 YouTube AI agents: Shorts, dubbing, subtitles, thumbnails, SEO, uploads, growth and monetization",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}

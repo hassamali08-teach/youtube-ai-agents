@@ -1,0 +1,5 @@
+# youtube-studio plugin: Python 3.10+
+# Install: python -m pip install -r requirements.txt
+python-dotenv>=1.0
+requests>=2.31
+Pillow>=10.0

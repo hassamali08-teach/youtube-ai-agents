@@ -1,0 +1,65 @@
+# --- Secrets (never commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- OAuth tokens / Google client secrets ---
+token.json
+*token*.json
+*.token
+client_secret*.json
+credentials.json
+oauth*.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# --- Large media (test videos, renders, audio) ---
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.mpeg
+*.mpga
+*.ogg
+*.opus
+*.flac
+
+# --- Client voice recordings (private, never commit) ---
+/sample/
+
+# --- Client test material (private; keep only the README) ---
+test/sample-video/*
+!test/sample-video/README.md
+
+# --- Our per-video outputs if a test run happens inside test/ ---
+test/**/studio.json
+test/**/shorts/
+test/**/audio/
+test/**/subtitles/
+test/**/thumbnails/
+test/**/metadata/
+
+# --- Cloudflare / Node ---
+node_modules/
+.wrangler/
+.dev.vars
+
+# --- Editors / OS / local Claude settings ---
+.claude/settings.local.json
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

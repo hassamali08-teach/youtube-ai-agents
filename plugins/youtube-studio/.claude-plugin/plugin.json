@@ -1,0 +1,10 @@
+{
+  "name": "youtube-studio",
+  "displayName": "YouTube Studio",
+  "version": "0.1.0",
+  "description": "Turns one edited Tigrinya video into Shorts, dubbed audio, subtitles, thumbnails, SEO and scheduled uploads",
+  "author": {
+    "name": "Hassam Islam"
+  },
+  "keywords": ["youtube", "shorts", "dubbing", "subtitles", "tigrinya", "elevenlabs"]
+}
